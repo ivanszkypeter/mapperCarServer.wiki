@@ -1,4 +1,4 @@
-#Map Maker Car
+#Map Creator Car
 This hobby project is about creating a room mapper car.
 The car creates a map of the room, which tells its users wether a specific part of the room is reacheable by the car or not.
 Our aim is to further develop the project by enhancing it with a vacuum cleaner. Doing so a robot vacuum cleaner is created which cleanes the whole place the robot can reach.
