@@ -5,4 +5,4 @@ Our aim is to further develop the project by enhancing it with a vacuum cleaner.
 
 This git repo contains the java program controlling the robot.
 
-Since we are Hungarian, some of our notes is in Hungarian language. Later we would like to translate the important notes into English.
+Since we are Hungarian, some of our notes is in Hungarian language. Later we would like to translate the important ones into English.
